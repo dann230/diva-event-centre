@@ -1,0 +1,6 @@
+{
+  "name": "Diva Event Centre",
+  "description": "Premier luxury event venue along KM 31, Lekki-Epe Expressway, Ajah, Lagos, Nigeria for weddings, corporate conferences, galas, and private celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
