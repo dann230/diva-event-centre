@@ -1,3 +1,9 @@
+import heroGrandHallImg from '../assets/images/hero_grand_hall_1796279682855.jpg';
+import secondaryHallImg from '../assets/images/space_secondary_hall_1796279684794.jpg';
+import conferenceSuiteImg from '../assets/images/space_conference_suite_1796279683990.jpg';
+import stageDecorImg from '../assets/images/gallery_stage_decor_1796279683895.jpg';
+import tableDetailImg from '../assets/images/gallery_table_detail_1796279684167.jpg';
+import exteriorFacadeImg from '../assets/images/exterior_evening_facade_1796279685746.jpg';
 import type {
   EventCategory,
   EventSpace,
@@ -81,13 +87,24 @@ export const PAGE_METADATA: Record<
   },
 };
 
+/**
+ * Resolves any asset path placed in `public/` against Vite's configured `BASE_URL`
+ * (e.g. `/diva-event-centre/` on GitHub Pages or `/` in local dev).
+ */
+export function resolvePublicAssetUrl(relativePath: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  const normalizedPath = relativePath.replace(/^\/+/, '');
+  return `${normalizedBase}${normalizedPath}`;
+}
+
 export const VENUE_IMAGES = {
-  heroGrandHall: '/src/assets/images/hero_grand_hall_1796279682855.jpg',
-  secondaryHall: '/src/assets/images/space_secondary_hall_1796279684794.jpg',
-  conferenceSuite: '/src/assets/images/space_conference_suite_1796279683990.jpg',
-  stageDecor: '/src/assets/images/gallery_stage_decor_1796279683895.jpg',
-  tableDetail: '/src/assets/images/gallery_table_detail_1796279684167.jpg',
-  exteriorFacade: '/src/assets/images/exterior_evening_facade_1796279685746.jpg',
+  heroGrandHall: heroGrandHallImg,
+  secondaryHall: secondaryHallImg,
+  conferenceSuite: conferenceSuiteImg,
+  stageDecor: stageDecorImg,
+  tableDetail: tableDetailImg,
+  exteriorFacade: exteriorFacadeImg,
 } as const;
 
 export const EVENT_SPACES: EventSpace[] = [
